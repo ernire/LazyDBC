@@ -1,0 +1,10 @@
+# Normalize line endings: store and check out text files as LF,
+# regardless of core.autocrlf (e.g. a Windows-style global config).
+* text=auto eol=lf
+
+# Binary files: never touch
+*.png binary
+*.jpg binary
+*.gz  binary
+*.h5  binary
+*.bin binary

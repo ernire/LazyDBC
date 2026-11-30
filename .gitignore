@@ -1,0 +1,14 @@
+# Build output
+build/
+build-*/
+cmake-build-*/
+
+# CLion / JetBrains
+.idea/
+
+# Personal CMake presets
+CMakeUserPresets.json
+
+# Editor / OS clutter
+*.swp
+.DS_Store
